@@ -1,0 +1,15 @@
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.AssemblyInfoInputs.cache
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.AssemblyInfo.cs
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.csproj.CoreCompileInputs.cache
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.sourcelink.json
+D:\Projects\weather-app\WeatherApp\WeatherApp\bin\Debug\net10.0\WeatherApp.exe
+D:\Projects\weather-app\WeatherApp\WeatherApp\bin\Debug\net10.0\WeatherApp.deps.json
+D:\Projects\weather-app\WeatherApp\WeatherApp\bin\Debug\net10.0\WeatherApp.runtimeconfig.json
+D:\Projects\weather-app\WeatherApp\WeatherApp\bin\Debug\net10.0\WeatherApp.dll
+D:\Projects\weather-app\WeatherApp\WeatherApp\bin\Debug\net10.0\WeatherApp.pdb
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.dll
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\refint\WeatherApp.dll
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.pdb
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\WeatherApp.genruntimeconfig.cache
+D:\Projects\weather-app\WeatherApp\WeatherApp\obj\Debug\net10.0\ref\WeatherApp.dll
