@@ -1,0 +1,6 @@
+name: Krakow
+variables:
+  - name: latitude
+    value: "50.06"
+  - name: longitude
+    value: "19.94"
