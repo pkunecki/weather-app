@@ -1,6 +1,0 @@
-name: Development
-variables:
-  - name: latitude
-    value: "52.23"
-  - name: longitude
-    value: "21.01"
